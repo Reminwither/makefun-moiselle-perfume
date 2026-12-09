@@ -1,3 +1,8 @@
+"""Write the bounty entry, limited to 280 characters, without a trailing newline.
+
+The destination is entry.txt in MAKEFUN_OUTPUT_DIR, which defaults to /output.
+"""
+
 import os
 from pathlib import Path
 
